@@ -1,0 +1,12 @@
+{
+  "name": "tecserv-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional da TecServ Caldeiraria & Usinagem (Barra Mansa/RJ). Estático; o build só gera a pasta dist/.",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node serve.js . 4187",
+    "preview": "node build.js && node serve.js dist 4188",
+    "imagens": "node scripts/gerar-imagens.cjs"
+  }
+}

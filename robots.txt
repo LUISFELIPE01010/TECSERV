@@ -1,0 +1,36 @@
+# TecServ Caldeiraria & Usinagem - rastreamento liberado para buscadores e para crawlers de IA.
+User-agent: *
+Allow: /
+
+# Crawlers de IA (permitem que a TecServ seja citada em ChatGPT, Perplexity, Claude, Gemini e Apple Intelligence)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.tecservcaldeiraria.com.br/sitemap.xml

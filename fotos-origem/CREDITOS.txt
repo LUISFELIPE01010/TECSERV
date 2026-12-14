@@ -1,0 +1,28 @@
+De onde vieram as imagens
+=========================
+
+MATERIAL DO CLIENTE
+  logo-tecserv.webp      logotipo
+  prototipo-hero.jpg     esboco da hero (so referencia, nao vai para o site)
+
+BANCO DE IMAGENS — UNSPLASH (baixadas em 13/12/2026)
+Licenca Unsplash: uso comercial gratuito, sem credito obrigatorio.
+https://unsplash.com/license
+Sao fotos ILUSTRATIVAS, nao da TecServ: trocar pelas fotos reais quando o
+cliente mandar (mesmo nome de arquivo + "npm run imagens").
+
+  hero-fresa.jpg          https://unsplash.com/photos/hJ4JxDJkRUw
+  card-caldeiraria.jpg    https://unsplash.com/photos/tXJhAFVOHVk
+  card-usinagem.jpg       https://images.unsplash.com/photo-1713371398484-cc4e4f6a262a
+  card-pecas.jpg          https://images.unsplash.com/photo-1769147339214-076740872485
+  card-manutencao.jpg     https://unsplash.com/photos/hTUdXgbhd3o
+  sobre-oficina.jpg       https://images.unsplash.com/photo-1787039467622-ddec5c24320c
+  faixa-processo.jpg      https://unsplash.com/photos/SLIFI67jv5k
+  port-solda-1.jpg        https://unsplash.com/photos/Wiu3w-99tNg
+  port-solda-2.jpg        https://unsplash.com/photos/GAEvM4qvlBk
+  port-solda-3.jpg        https://unsplash.com/photos/9Q_pLLP_jmA
+  port-estrutura.jpg      https://unsplash.com/photos/yx9PDlQnIh0
+  port-fresamento.jpg     https://images.unsplash.com/photo-1740209475472-aa7d280f7452
+  port-torno-1.jpg        https://images.unsplash.com/photo-1666634157070-6fd830fb5672
+  port-torno-2.jpg        https://images.unsplash.com/photo-1666618090858-fbcee636bd3e
+  port-torno-cnc.jpg      https://images.unsplash.com/photo-1727292485858-588c7652ad69

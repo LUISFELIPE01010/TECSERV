@@ -1,0 +1,157 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/inicio",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre",
+      "destination": "/#sobre",
+      "permanent": true
+    },
+    {
+      "source": "/sobre-nos",
+      "destination": "/#sobre",
+      "permanent": true
+    },
+    {
+      "source": "/quem-somos",
+      "destination": "/#sobre",
+      "permanent": true
+    },
+    {
+      "source": "/empresa",
+      "destination": "/#sobre",
+      "permanent": true
+    },
+    {
+      "source": "/servicos",
+      "destination": "/#servicos",
+      "permanent": true
+    },
+    {
+      "source": "/caldeiraria",
+      "destination": "/#servico-caldeiraria",
+      "permanent": true
+    },
+    {
+      "source": "/usinagem",
+      "destination": "/#servico-usinagem",
+      "permanent": true
+    },
+    {
+      "source": "/fabricacao-de-pecas",
+      "destination": "/#servico-pecas",
+      "permanent": true
+    },
+    {
+      "source": "/pecas",
+      "destination": "/#servico-pecas",
+      "permanent": true
+    },
+    {
+      "source": "/manutencao",
+      "destination": "/#servico-manutencao",
+      "permanent": true
+    },
+    {
+      "source": "/manutencao-industrial",
+      "destination": "/#servico-manutencao",
+      "permanent": true
+    },
+    {
+      "source": "/solda",
+      "destination": "/#servico-solda",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/#portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/projetos",
+      "destination": "/#portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/galeria",
+      "destination": "/#portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/perguntas-frequentes",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/contato",
+      "destination": "/#contato",
+      "permanent": true
+    },
+    {
+      "source": "/fale-conosco",
+      "destination": "/#contato",
+      "permanent": true
+    },
+    {
+      "source": "/orcamento",
+      "destination": "/#contato",
+      "permanent": true
+    }
+  ]
+}
